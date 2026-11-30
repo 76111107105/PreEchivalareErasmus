@@ -67,19 +67,4 @@ Dacă modelul oficial are altă structură, ajustează metoda `DetecteazaColoane
 Textele și coloanele din `DocxService.cs` sunt o propunere; aliniază-le cu modelul `.docx` din `resurse/`
 (antet, formulări, semnături, coloane).
 
-## Publicare pe GitHub
-```bash
-cd PreEchivalareErasmus
-git init -b main
-git add .
-git commit -m "Initial commit: aplicatie pre-echivalare Erasmus"
-# varianta 1 - GitHub CLI
-gh repo create PreEchivalareErasmus --public --source=. --push
-# varianta 2 - repo creat manual pe github.com
-git remote add origin https://github.com/<utilizator>/PreEchivalareErasmus.git
-git push -u origin main
-```
-În Visual Studio: **Git → Create Git Repository…** → *Push to GitHub*.
 
-## Licență
-MIT – vezi `LICENSE` (înlocuiește `<Numele tău>`).
