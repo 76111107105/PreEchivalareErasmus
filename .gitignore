@@ -1,0 +1,18 @@
+## Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+TestResults/
+[Dd]ebug/
+[Rr]elease/
+*.nupkg
+.idea/
+
+## Fișiere generate de aplicație
+iesire/
+
+## Fișiere temporare Office
+~$*
